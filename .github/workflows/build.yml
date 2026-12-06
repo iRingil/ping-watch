@@ -29,7 +29,7 @@ jobs:
           toolchain: 1.99.1
           components: rustfmt, clippy
       - name: Install cargo-audit
-        uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
+        uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: cargo-audit@0.23.0
       - name: cargo audit
@@ -42,7 +42,7 @@ jobs:
         run: cargo test --locked
       # Writes the third-party license notices shipped with the app (build.cmd runs it).
       - name: Install cargo-about
-        uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
+        uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: cargo-about@0.9.3
       # Inno Setup 7 is not on Chocolatey and not on the runner image: the official release, pinned and checked.
