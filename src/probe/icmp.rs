@@ -139,7 +139,7 @@ impl Pinger {
                 }
                 code if is_no_route(code) => return Err(IcmpError::NoRoute(target)),
                 code => {
-                    let message = windows::core::HRESULT::from_win32(code).message().trim().to_owned();
+                    let message = windows::core::WIN32_ERROR(code).to_hresult().message().trim().to_owned();
                     return Err(IcmpError::Send { code, message });
                 }
             }

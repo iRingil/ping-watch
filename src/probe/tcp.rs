@@ -28,7 +28,7 @@ use windows::Win32::Networking::WinSock::{
     SOCKADDR_IN, SOCKADDR_IN6, SOCKADDR_INET, SOCKET, TCP_INITIAL_RTO_DEFAULT_RTT,
     TCP_INITIAL_RTO_NO_SYN_RETRANSMISSIONS, TCP_INITIAL_RTO_PARAMETERS, WSAIoctl,
 };
-use windows::core::HRESULT;
+use windows::core::WIN32_ERROR;
 
 use crate::i18n::{Message, n};
 use crate::probe::firewall::{self, AnswerWatch};
@@ -116,7 +116,7 @@ impl TcpError {
 fn is_no_route_error(error: &windows::core::Error) -> bool {
     [1231, 1232]
         .into_iter()
-        .any(|code| icmp::is_no_route(code) && error.code() == HRESULT::from_win32(code))
+        .any(|code| icmp::is_no_route(code) && error.code() == WIN32_ERROR(code).to_hresult())
 }
 
 /// Which probe an answer belongs to: the target's address, its port, and the probe's local port.
