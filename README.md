@@ -6,20 +6,20 @@
     <a href="https://doc.rust-lang.org/edition-guide/rust-2024/">
         <img src="https://img.shields.io/badge/rust-2024_edition-informational" alt="Rust edition">
     </a>
-    <a href="https://crates.io/crates/eframe/0.37.0">
-        <img src="https://img.shields.io/badge/eframe-v0.37.0-informational" alt="eframe version">
+    <a href="https://crates.io/crates/eframe/0.38.1">
+        <img src="https://img.shields.io/badge/eframe-v0.38.1-informational" alt="eframe version">
     </a>
-    <a href="https://crates.io/crates/egui_plot/0.38.0">
-        <img src="https://img.shields.io/badge/egui__plot-v0.38.0-informational" alt="egui_plot version">
+    <a href="https://crates.io/crates/egui_plot/0.39.0">
+        <img src="https://img.shields.io/badge/egui__plot-v0.39.0-informational" alt="egui_plot version">
     </a>
-    <a href="https://crates.io/crates/rusqlite/0.43.0">
-        <img src="https://img.shields.io/badge/rusqlite-v0.43.0-informational" alt="rusqlite version">
+    <a href="https://crates.io/crates/rusqlite/0.44.0">
+        <img src="https://img.shields.io/badge/rusqlite-v0.44.0-informational" alt="rusqlite version">
     </a>
-    <a href="https://crates.io/crates/windows/0.62.2">
-        <img src="https://img.shields.io/badge/windows-v0.62.2-informational" alt="windows version">
+    <a href="https://crates.io/crates/windows/0.101.0">
+        <img src="https://img.shields.io/badge/windows-v0.101.0-informational" alt="windows version">
     </a>
-    <a href="https://crates.io/crates/tray-icon/0.26.1">
-        <img src="https://img.shields.io/badge/tray--icon-v0.26.1-informational" alt="tray-icon version">
+    <a href="https://crates.io/crates/tray-icon/0.28.0">
+        <img src="https://img.shields.io/badge/tray--icon-v0.28.0-informational" alt="tray-icon version">
     </a>
 </p>
 <p align="center">
